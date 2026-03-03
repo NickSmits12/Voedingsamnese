@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Methodiek - Diëtistenpraktijk Balans</title>
+
+<style>
+        :root {
+            --green-dark: #2d5a27;
+            --green-medium: #4a8c44;
+            --green-light: #a8d5a2;
+            --bg-light: #f4f8f4;
+            --text: #333;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 18px;
+            line-height: 1.6;
+            color: var(--text);
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 1rem;
+            background-color: var(--bg-light);
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            background: #fff;
+            padding: 0.8rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 10px;
+            z-index: 1000;
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+        nav a {
+            text-decoration: none;
+            color: var(--green-dark);
+            font-weight: 600;
+            padding: 0.5rem 0.8rem;
+            border-radius: 6px;
+            transition: background 0.2s, box-shadow 0.2s;
+        }
+        nav a:hover { background: var(--green-light); }
+        nav a.active { background: var(--green-medium); color: white; }
+        .dropdown { position: relative; display: inline-block; }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #fff;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.1);
+            z-index: 1000;
+            border-radius: 8px;
+            top: 100%;
+            left: 0;
+            text-align: left;
+        }
+        .dropdown-content a {
+            color: #333;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            font-weight: 500;
+        }
+        .dropdown-content a:hover { background-color: #f1f1f1; color: var(--green-dark); }
+        .dropdown:hover .dropdown-content { display: block; }
+        main {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        h1, h2 { color: var(--green-dark); font-size: 2.5rem; }
+        
+        .methodiek-sectie {
+            margin-bottom: 2.5rem;
+        }
+        
+        .voeding-blok {
+            background: #f9fbf9;
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-top: 1.5rem;
+            border-left: 4px solid var(--green-dark);
+        }
+        .icon {
+            vertical-align: middle;
+            margin-right: 8px;
+            width: 24px; height: 24px;
+        }
+        footer {
+            font-size: 0.85rem;
+            color: #555;
+            margin-top: 3rem;
+            padding: 2rem;
+            background: #fff;
+            border-radius: 12px;
+        }
+        footer a {
+            color: var(--green-dark);
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="homepagina.html">Home</a>
+        <a href="overons.html">Over ons</a>
+        <div class="dropdown">
+            <a href="#">Diensten ▾</a>
+            <div class="dropdown-content">
+                <a href="inschrijven.html">Inschrijven</a>
+                <a href="feedback.html">Feedback</a>
+                <a href="methodiek.html" class="active">Methodiek</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+<main>
+
+<h1>Onze Methodiek</h1>
+<p>Bij Diëtistenpraktijk Balans werken we volgens een gestructureerde en wetenschappelijk onderbouwde methode om uw gezondheidsdoelen te bereiken.</p>
+<img src="https://images.unsplash.com/photo-1598970434795-0c54fe7c0642?auto=format&fit=crop&w=900&q=80" alt="Consult met senior" style="width:100%;height:auto;border-radius:12px;margin:1.5rem 0;">
+
+<section class="methodiek-sectie">
+    <h2>Stap voor stap naar een gezonder leven</h2>
+    <div class="voeding-blok">
+        <h3>1. De Voedingsanamnese</h3>
+        <p>Alles begint bij inzicht. We brengen uw huidige eetpatroon, leefstijl en medische achtergrond in kaart om een nulmeting te maken.</p>
+    </div>
+    <div class="voeding-blok">
+        <h3>2. Analyse & Doelen</h3>
+        <p>Op basis van de verzamelde gegevens stellen we samen realistische en haalbare doelen op die passen bij uw dagelijks leven.</p>
+    </div>
+    <div class="voeding-blok">
+        <h3>3. Persoonlijk Plan</h3>
+        <p>U ontvangt een advies op maat, waarbij we niet alleen kijken naar wát u eet, maar ook naar het gedrag en de motivatie daarachter.</p>
+    </div>
+</section>
+
+<section class="methodiek-sectie">
+    <h2>Wetenschappelijke Onderbouwing (65+)</h2>
+    <p>Onze adviezen voor senioren zijn gebaseerd op de nieuwste richtlijnen van de Gezondheidsraad en het Voedingscentrum.</p>
+
+    <div class="voeding-blok">
+        <h2>
+            <img class="icon" src="https://openmoji.org/data/black/svg/2600.svg" width="24">
+            Vitamine D
+        </h2>
+        <p>Vitamine D is belangrijk voor sterke botten en spieren en ondersteunt het immuunsysteem. Ouderen maken vaak minder vitamine D aan door een verminderde huidproductie en minder blootstelling aan zonlicht.</p>
+        <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #e0e0e0;">
+            <h3>Focus voor 65-plussers:</h3>
+            <ul>
+                <li><strong>Huidproductie:</strong> De huid wordt dunner en minder efficiënt in het aanmaken van vitamine D (Gezondheidsraad, 2012).</li>
+                <li><strong>Botbehoud:</strong> Cruciaal voor het voorkomen van osteoporose en vallen.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="voeding-blok">
+        <h2>
+            <img class="icon" src="https://openmoji.org/data/black/svg/1F48A.svg" width="24">
+            Vitamine B12
+        </h2>
+        <p>Essentieel voor het zenuwstelsel en bloedvorming. Bij ouderen is de opname vaak verminderd door fysiologische veranderingen in de maag.</p>
+        <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #e0e0e0;">
+            <h3>Focus voor 65-plussers:</h3>
+            <ul>
+                <li><strong>Maagzuur:</strong> Een afname van maagzuur belemmert de opname uit natuurlijke bronnen (Voedingscentrum, z.d.).</li>
+                <li><strong>Cognitie:</strong> Voorkomen van vermoeidheid en neurologische klachten.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="voeding-blok">
+        <h2>
+            <img class="icon" src="https://openmoji.org/data/black/svg/1F95A.svg" width="24">
+            Eiwitten & Calcium
+        </h2>
+        <p>Eiwitten ondersteunen het behoud van spiermassa (preventie van sarcopenie), terwijl calcium zorgt voor de botsterkte.</p>
+        <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #e0e0e0;">
+            <h3>Focus voor 65-plussers:</h3>
+            <ul>
+                <li><strong>Spiermassa:</strong> Behoud van kracht en zelfstandigheid.</li>
+                <li><strong>Botdichtheid:</strong> Verminderen van de kans op fracturen bij een val.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+<strong>Referenties (APA-stijl)</strong>
+<ul>
+<li>Voedingscentrum. (z.d.). <i>Senioren</i>. Geraadpleegd op 21 februari 2026, van <a href="https://www.voedingscentrum.nl/nl/service/vraag-en-antwoord/gezonde-voeding-en-voedingsstoffen/waar-moet-ik-op-letten-als-ik-ouder-word-.aspx" target="_blank">https://www.voedingscentrum.nl</a></li>
+<li>Gezondheidsraad. (2012). <i>Evaluatie van de vitamine D-normen</i>. Den Haag: Gezondheidsraad.</li>
+</ul>
+</footer>
+
+</body>
+</html>

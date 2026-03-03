@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Nature-inspired palette: Sage, Earth, Cream, Stone */
+  --background: 60 20% 98%;      /* Soft cream white */
+  --foreground: 120 10% 20%;     /* Dark moss grey for text */
+  
+  --primary: 136 30% 45%;        /* Sage green */
+  --primary-foreground: 0 0% 100%;
+  
+  --secondary: 35 30% 88%;       /* Soft beige/sand */
+  --secondary-foreground: 120 10% 25%;
+  
+  --muted: 120 10% 94%;          /* Very light sage grey */
+  --muted-foreground: 120 8% 45%; /* Muted text */
+  
+  --accent: 25 40% 60%;          /* Terracotta/Earth accent */
+  --accent-foreground: 0 0% 100%;
+  
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+
+  --border: 120 10% 85%;
+  --input: 120 10% 90%;
+  --ring: 136 30% 45%;
+
+  --radius: 0.75rem;
+  
+  /* Typography Variables */
+  --font-sans: 'DM Sans', sans-serif;
+  --font-display: 'Playfair Display', serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/20;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply font-bold tracking-tight text-foreground/90;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 rounded-full px-8 py-3 font-medium;
+  }
+  
+  .card-hover {
+    @apply hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-border/40;
+  }
+}
