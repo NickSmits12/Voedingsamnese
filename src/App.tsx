@@ -32,9 +32,9 @@ function Router() {
       <main className="flex-grow">
         <Switch>
           <Route path="/">
-            <Redirect to="/homepagina.html" />
+            <Redirect to="/index.html" />
           </Route>
-          <Route path="/homepagina.html" component={Home} />
+          <Route path="/index.html" component={Home} />
           <Route path="/about" component={About} />
           <Route path="/services" component={Services} />
           <Route path="/contact" component={Contact} />
